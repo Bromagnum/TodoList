@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xHnea2dAEi8=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\TodoList\\TodoList.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GÖKTUĞ\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.1\\microsoft.aspnetcore.app.internal.assets.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
